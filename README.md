@@ -1,33 +1,49 @@
 <p align="center">
-  <img src="./assets/banner-v3.svg" alt="Hi, I'm Ali" width="100%" />
+  <img src="./assets/banner-v3.svg" alt="Hi, I'm Ali! Full-stack developer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=800&color=4FA3F7&center=true&vCenter=true&width=620&lines=Building+full-stack+web+apps;TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Python;Web+scraping+%26+data+analysis;Always+building%2C+always+learning" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2800&pause=900&color=4FA3F7&center=true&vCenter=true&width=760&height=40&lines=FULL-STACK+DEVELOPER;AI+ENGINEER;NEXT.JS+%E2%80%A2+TYPESCRIPT+%E2%80%A2+PYTHON+%E2%80%A2+LANGCHAIN;ALWAYS+BUILDING%2C+ALWAYS+LEARNING" alt="Full-stack developer, AI engineer" />
 </p>
 
 <p align="center">
-  <a href="LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-1E5FD6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:EMAIL_ADDRESS"><img src="https://img.shields.io/badge/Email-5FB52A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-103A8F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:EMAIL_ADDRESS"><img src="https://img.shields.io/badge/Email-3FA63A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### ☁️ About me
+<br/>
 
-- 🌐 I build **web apps and platforms** end to end — from the UI to the API and the database
-- 📊 Started out in **data analysis**, and still love turning raw data into insights
-- 🕷️ I enjoy **web scraping & automation** with Python and Selenium
-- 🌱 Currently exploring real-time apps, backend optimization and AI tools
-
-### 🛠️ Tech stack
+<img src="./assets/header-about.svg" alt="About me" height="44" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,html,css&theme=light" alt="Languages" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,spring&theme=light" alt="Frameworks" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,git,vscode,postman&theme=light" alt="Tools" />
+  <img src="./assets/about.svg" width="100%" alt="Ali - Full-Stack Developer and AI Engineer. Web: I build web apps and platforms end to end with Next.js, React, TypeScript, Spring Boot and PostgreSQL. AI: I build AI agents and assistants with LangChain, OpenAI and MCP. Data: started in data analysis, still love scraping, automation and data. Always building, always learning." />
 </p>
 
-### 🌄 Contributions
+<br/>
+
+<img src="./assets/header-stack.svg" alt="Tech stack" height="44" />
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,html,css,react,nextjs,tailwind&theme=light" alt="TypeScript, JavaScript, Python, Java, HTML, CSS, React, Next.js, Tailwind" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,postgres,mysql,firebase,docker,git,vscode&theme=light" alt="Node.js, Express, Spring, PostgreSQL, MySQL, Firebase, Docker, Git, VS Code" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-103A8F?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/OpenAI-103A8F?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/MCP-103A8F?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/pandas-3FA63A?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/Selenium-3FA63A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
+  <img src="https://img.shields.io/badge/Streamlit-3FA63A?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
+
+<br/>
+
+<img src="./assets/header-contrib.svg" alt="Contributions" height="44" />
 
 <p align="center">
   <img src="./profile-3d-contrib/profile-customize.svg" alt="3D contribution graph" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/taskbar.svg" alt="" width="100%" />
 </p>
