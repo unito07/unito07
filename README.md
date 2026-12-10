@@ -41,7 +41,7 @@
 <img src="./assets/header-contrib.svg" alt="Contributions" height="44" />
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-customize.svg" alt="3D contribution graph" width="100%" />
+  <img src="./profile-3d-contrib/contributions.svg" alt="3D contribution graph" width="100%" />
 </p>
 
 <p align="center">
