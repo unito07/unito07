@@ -22,6 +22,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/contrib-settings.json
+      - name: Remove the language pie chart
+        run: perl -0pi -e 's{<g transform="translate\(40, 520\)">.*?(?=<g><text style="font-size: 32px)}{}s' profile-3d-contrib/profile-customize.svg
       - name: Commit graph
         run: |
           git config user.name github-actions
