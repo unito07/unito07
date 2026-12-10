@@ -16,7 +16,7 @@
 <img src="./assets/header-about.svg" alt="About me" height="44" />
 
 <p align="center">
-  <img src="./assets/about.svg" width="100%" alt="Ali - Full-Stack Developer and AI Engineer. Web: I build web apps and platforms end to end with Next.js, React, TypeScript, Spring Boot and PostgreSQL. AI: I build AI agents and assistants with LangChain, OpenAI and MCP. Data: started in data analysis, still love scraping, automation and data. Always building, always learning." />
+  <img src="./assets/about-v2.svg" width="100%" alt="Ali - Full-Stack Developer and AI Engineer. Web: I build web apps and platforms end to end with Next.js, React, TypeScript, Spring Boot and PostgreSQL. AI: I build AI agents and assistants with LangChain, OpenAI and MCP. Data: started in data analysis, still love scraping, automation and data." />
 </p>
 
 <br/>
