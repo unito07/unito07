@@ -1,48 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b33"/>
+    <clipPath id="frame"><rect width="1200" height="300" rx="16"/></clipPath>
+
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e5fd6"/>
+      <stop offset="0.55" stop-color="#3f8cf0"/>
+      <stop offset="1" stop-color="#9fd0ff"/>
     </linearGradient>
-    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#7c3aed"/>
-      <stop offset="0.5" stop-color="#2563eb"/>
-      <stop offset="1" stop-color="#06b6d4"/>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6fbf3a"/>
+      <stop offset="1" stop-color="#3f8f1f"/>
     </linearGradient>
-    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#c4b5fd"/>
-      <stop offset="0.5" stop-color="#93c5fd"/>
-      <stop offset="1" stop-color="#67e8f9"/>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fd14f"/>
+      <stop offset="0.45" stop-color="#5fb52a"/>
+      <stop offset="1" stop-color="#2f7d17"/>
     </linearGradient>
+    <radialGradient id="sheen" cx="0.3" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#d8f5a6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#d8f5a6" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="wispy" x="-20%" y="-100%" width="140%" height="300%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <filter id="shadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0b2e6b" flood-opacity=".45"/>
+    </filter>
+
+    <g id="cloud">
+      <ellipse cx="0" cy="0" rx="46" ry="20"/>
+      <ellipse cx="-30" cy="6" rx="30" ry="14"/>
+      <ellipse cx="32" cy="6" rx="34" ry="14"/>
+      <ellipse cx="6" cy="-12" rx="26" ry="16"/>
+    </g>
+
     <style>
-      .w1 { animation: drift 9s ease-in-out infinite alternate; }
-      .w2 { animation: drift 13s ease-in-out infinite alternate-reverse; }
-      .title { font: 800 64px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#txt);
+      .drift1 { animation: drift 60s linear infinite; }
+      .drift2 { animation: drift 90s linear infinite; }
+      .drift3 { animation: drift 120s linear infinite; }
+      @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-1400px); } }
+      .title { font: 700 62px 'Trebuchet MS', 'Segoe UI', Tahoma, Verdana, sans-serif; fill: #ffffff;
                opacity: 0; animation: rise 1.2s ease-out .2s forwards; }
-      .sub { font: 500 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8b949e; letter-spacing: 3px;
+      .sub { font: 400 21px 'Trebuchet MS', 'Segoe UI', Tahoma, Verdana, sans-serif; fill: #eaf4ff; letter-spacing: 2px;
              opacity: 0; animation: rise 1.2s ease-out .7s forwards; }
-      .dot { fill: #67e8f9; animation: twinkle 3s ease-in-out infinite; }
-      @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-120px); } }
-      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-      @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
     </style>
   </defs>
 
-  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#sky)"/>
 
-  <circle class="dot" cx="140" cy="50" r="2"/>
-  <circle class="dot" cx="1040" cy="70" r="2.5" style="animation-delay:1s"/>
-  <circle class="dot" cx="920" cy="36" r="1.5" style="animation-delay:2s"/>
-  <circle class="dot" cx="260" cy="110" r="1.5" style="animation-delay:1.5s"/>
-  <circle class="dot" cx="1110" cy="140" r="2" style="animation-delay:.5s"/>
+    <!-- wispy high clouds -->
+    <g fill="#ffffff" opacity=".45" filter="url(#wispy)" class="drift3">
+      <ellipse cx="300" cy="40" rx="160" ry="8"/>
+      <ellipse cx="900" cy="60" rx="200" ry="9"/>
+      <ellipse cx="1700" cy="40" rx="160" ry="8"/>
+      <ellipse cx="2300" cy="60" rx="200" ry="9"/>
+    </g>
 
-  <g opacity=".35" class="w2">
-    <path fill="url(#wave)" d="M0 205 C 150 170 300 240 450 205 S 750 170 900 205 S 1200 240 1350 205 L 1350 260 L 0 260 Z"/>
+    <!-- puffy clouds (each layer drawn twice, 1400px apart, so the loop is seamless) -->
+    <g fill="#ffffff" opacity=".85" filter="url(#soft)" class="drift2">
+      <use href="#cloud" transform="translate(120 70) scale(.9)"/>
+      <use href="#cloud" transform="translate(1000 55) scale(1.1)"/>
+      <use href="#cloud" transform="translate(1520 70) scale(.9)"/>
+      <use href="#cloud" transform="translate(2400 55) scale(1.1)"/>
+    </g>
+    <g fill="#ffffff" opacity=".95" filter="url(#soft)" class="drift1">
+      <use href="#cloud" transform="translate(760 150) scale(1.3)"/>
+      <use href="#cloud" transform="translate(1110 170) scale(.8)"/>
+      <use href="#cloud" transform="translate(2160 150) scale(1.3)"/>
+      <use href="#cloud" transform="translate(2510 170) scale(.8)"/>
+    </g>
+
+    <!-- hills -->
+    <path fill="url(#hillBack)" d="M0 250 C 260 215 520 222 760 238 S 1080 232 1200 226 L1200 300 L0 300 Z"/>
+    <path fill="url(#hillFront)" d="M0 232 C 180 196 420 190 640 222 S 1000 276 1200 262 L1200 300 L0 300 Z"/>
+    <path fill="url(#sheen)" d="M0 232 C 180 196 420 190 640 222 S 1000 276 1200 262 L1200 300 L0 300 Z"/>
+
+    <text class="title" x="600" y="112" text-anchor="middle" filter="url(#shadow)">Hi, I'm Ali 👋</text>
+    <text class="sub" x="600" y="152" text-anchor="middle" filter="url(#shadow)">Full-stack developer · data enthusiast · always building</text>
   </g>
-  <g opacity=".7" class="w1">
-    <path fill="url(#wave)" d="M0 225 C 120 200 240 250 360 225 S 600 200 720 225 S 960 250 1080 225 S 1320 200 1440 225 L 1440 260 L 0 260 Z"/>
-  </g>
-
-  <text class="title" x="600" y="118" text-anchor="middle">Hi, I'm Ali 👋</text>
-  <text class="sub" x="600" y="162" text-anchor="middle">FULL-STACK DEVELOPER · DATA ENTHUSIAST · BUILDER</text>
 </svg>
