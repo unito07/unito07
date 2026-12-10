@@ -1,0 +1,31 @@
+name: Generate contribution graph
+
+on:
+  schedule:
+    - cron: "0 18 * * *" # once a day
+  workflow_dispatch:
+  push:
+    branches: [main, preview]
+    paths-ignore: [profile-3d-contrib/**]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/contrib-settings.json
+      - name: Commit graph
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A profile-3d-contrib
+          git diff --cached --quiet || git commit -m "Update contribution graph"
+          git push
