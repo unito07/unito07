@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-v3.svg" alt="Hi, I'm Ali! Full-stack developer" width="100%" />
+  <img src="./assets/banner-v3.svg" alt="Hi, I'm Abdirahman! Full-stack developer" width="100%" />
 </p>
 
 <p align="center">
